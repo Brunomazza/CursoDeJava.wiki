@@ -1,6 +1,6 @@
 Welcome to the CursoDeJava wiki!
 
-_Programación orientada a objetos_
+# _Programación orientada a objetos_
 La Programación Orientada a Objetos (POO, en español; OOP, según sus siglas en inglés) es un paradigma de programación que parte del concepto de "objetos" como base, los cuales contienen información en forma de campos (a veces también referidos como atributos o propiedades) y código en forma de métodos.
 
 Los objetos son capaces de interactuar y modificar los valores contenidos en sus campos o atributos (estado) a través de sus métodos (comportamiento)
